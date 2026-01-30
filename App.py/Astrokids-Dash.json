@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "astrokids-dash",
+  "private_key_id": "4c9b1adfa8943c2a7dfb5530f71b3bbf2d2dea28",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCqXiFGj/kVYIG+\n4CF9r2tAtF2kb1pe3I/J/+I/4m6fVilOIdEp6VfLb2U13oAZP/PeKQbhVhrCIscr\n3yfjdEPPMZWdaQvo2jvza17aIqKXyrjDim6UiQCzgxibifxrXyEInZ7NlJVjYoUl\nk+Y+R1GQdKLfSlSKDHadivIqyAJGOaXt647qdxiXkokygEaZmiXcNXaNagGmd0Ly\nE8TlM6x9RfbZAR+kbdsmWM9xvorIR61paaxIpRGbzQXszyUPrnnzxi8OeEnfAh06\nxgpDJI5tc4isLYeJZ9lY3JLFBRZRT9ZcockUckj5/2N95a5xye3wWfAaqpC/wBTL\n7Z9HrIfxAgMBAAECggEAHXmkoyskioTEXcw0LyUK1sp9ywWy6meZfvbE442e2vVS\ntyBVqj0jQeCXb577paKxY/XQKWs2vPC8acQ1h/4k/zNSccXrWBFtvtsMMYw9eiqK\nFdac9BjR5LzhJIPWhpMSSYXPpDy5LdUtOQeiFZNMMsRjK2OWRb4LRY11AV7SOejW\nF1Eps8LlLmk8v2fMpMIsInzub4GukoTb5Cb52xA6+lHsIhwQLqgy1efqCHao47jk\nROKMs31qmuENDlc1jSOq5rGG0BxpUzF/sTlKU9u+b+F7VlveBvB6AWJfj9xHIYI/\nuJiTgvUKD5jP10YoBgMh9QLAP1yb9CO8zmjJIKbPgwKBgQDXGJaWxSuf1hoA3Mvu\nlhBhLC5KoFqFY0kVhOySvN4Iemzd/wChZ6Ht+6WB2IfYR4GWj5UQgsgpjk8aVTlO\nsy8kLUqNr1G7zmO2iVE+HJJSoaB2SN6YbUshsuVHFlpxBbzzq6OyEWcTofoLZBhx\n9qpdu+6c2S1nX+hW0DppLEZuwwKBgQDKxA3WSrFmr7zZjkLay5U3vb4ccF8DsRGb\naiFzHQhGw1mOKnQ4l0H/eaN3UGJYAINweqVfnPLzoOZVXGcMCFJnbzWjesfrwtGz\naHNrRtJ71fD1yQdUpa3zhFD596opE4EQ+ssJ6npTR3OX+Mr14DwueRASFQCXjJOd\nSXqecOzrOwKBgQCKCxG6OVhCAFo363xF5rEkbAJZiogNyyaAVQqvMd8dedSctKdm\n7ueRoEscBidIuruEMSntqsFjSh2iPMfGpmC+ywJp4/aEnXSJFZ+6SQPvXCNrRmD1\nWk85lWJoOQRaPOCDUciA44JPq0iaPuchXLkB5zbAGvF0wqyN6p1SGkQpmQKBgQCu\neAnL9NM2n0ppDC7cYsZPgzV89PfcjlSvHKARk86WTOrXGBKOyx/fuoN8W69zN2Xh\nt7ZqUfr+xNjMZEjKorJ9C8TkmPZDF4wmyl5d1T+xjIHcixCCtli6K4UdwQwqcfzh\nZlqkepys4dNF1a6V6E8AUe0REf9DZ5NwiFQ41sQVFwKBgEW/f0Duwz+xBSKfUBB3\n74au+34qpjLLlZ/XvFaUIAVoYrofgr71sXma15MLxV0qA63ZJPubu10FSOF97adt\nTxVxAee3AbyK19y8mrdMU/9hh5WTPYptDrgNZiEYl3SGYTCQmFypwwQL56QJZbq/\nSkqgVtYAd+Ibs3J3arNicRBO\n-----END PRIVATE KEY-----\n",
+  "client_email": "astrokids-27@astrokids-dash.iam.gserviceaccount.com",
+  "client_id": "105172132768634702839",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/astrokids-27%40astrokids-dash.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
